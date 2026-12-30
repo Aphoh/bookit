@@ -1,0 +1,12 @@
+{
+  "bundleID": "com.example.Reader",
+  "cropTop": 0.097613,
+  "cropBottom": 0.965293,
+  "nextKey": 124,
+  "previousKey": 123,
+  "ocrLanguages": ["en-US"],
+  "firstButtonText": "",
+  "endMarkers": [],
+  "splitSpreads": true,
+  "title": "OCR Export"
+}
